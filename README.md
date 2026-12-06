@@ -60,6 +60,20 @@ hive-cognitive-protocol/
 
 ---
 
+## Quickstart: Running the Tensegrity Simulation
+The reference implementation requires only standard Python 3.9+ (zero external dependencies). Clone the repository and run the comparative homeostatic simulation:
+
+```bash
+git clone https://github.com
+cd hive-cognitive-protocol
+python -m core.simulation_demo
+```
+
+**Expected Output:**
+The simulation contrasts a homeostatic **Tensegrity Hive** against an **Unconstrained Swarm** where calibration penalties and Cognitive Sleep are stripped away—empirically demonstrating how uncalibrated confidence triggers epistemic collapse.
+
+---
+
 ## 5. Curated Ecosystem & Related Research
 The Hive Protocol is part of a broader intellectual movement toward resilient, open-ended, and institutionally safe multi-agent systems. Below is a living index of foundational concepts and open-source tools relevant to researchers working on this architecture:
 
@@ -97,8 +111,3 @@ If you use this architecture, terminology, or reference implementation in your r
   url          = {https://doi.org}
 }
 ```
-
----
-
-## test command in the terminal
-python -m core.simulation_demo
