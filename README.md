@@ -97,3 +97,8 @@ If you use this architecture, terminology, or reference implementation in your r
   url          = {https://doi.org}
 }
 ```
+
+---
+
+## test command in the terminal
+python -m core.simulation_demo
