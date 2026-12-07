@@ -95,6 +95,15 @@ The Hive Protocol is part of a broader intellectual movement toward resilient, o
 *Are you building a node, testing RCI calibration, or integrating Cognitive Sleep into your own agent framework? Open a Pull Request to list your research fork below.*
 
 * *(Awaiting initial community implementations — see `CONTRIBUTING.md`)*
+  
+## Curated Ecosystem & Community Nodes
+A peer-reviewed registry of foundational papers, frameworks, and independent community forks implementing Architectural Tensegrity.
+
+| Category | Resource / Node | Focus & Alignment | Maintainer |
+| :--- | :--- | :--- | :--- |
+| **Theory & Cybernetics** | [Ashby's Law of Requisite Variety](https://wikipedia.org) | Foundational homeostatic control | Classic |
+| **Scalable Oversight** | *Open for PRs* | Debate, adversarial critique & calibration | Community |
+| **Active Swarm Forks** | *Open for PRs* | Live distributed implementations of Hive | Community |
 
 ---
 
