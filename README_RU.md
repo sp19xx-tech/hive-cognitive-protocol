@@ -65,6 +65,14 @@
 *Если вы разрабатываете свой узел «Улья», тестируете метрику RCI или интегрируете «Когнитивный сон» в свой фреймворк — откройте Pull Request, чтобы добавить ссылку на ваш проект в этот реестр.*
 
 * *(Раздел открыт для первых реализаций сообщества — подробности в `CONTRIBUTING.md`)*
+## Curated Ecosystem & Community Nodes
+A peer-reviewed registry of foundational papers, frameworks, and independent community forks implementing Architectural Tensegrity.
+
+| Category | Resource / Node | Focus & Alignment | Maintainer |
+| :--- | :--- | :--- | :--- |
+| **Theory & Cybernetics** | [Ashby's Law of Requisite Variety](https://wikipedia.org) | Foundational homeostatic control | Classic |
+| **Scalable Oversight** | *Open for PRs* | Debate, adversarial critique & calibration | Community |
+| **Active Swarm Forks** | *Open for PRs* | Live distributed implementations of Hive | Community |
 
 ---
 
