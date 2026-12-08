@@ -64,7 +64,7 @@ hive-cognitive-protocol/
 The reference implementation requires only standard Python 3.9+ (zero external dependencies). Clone the repository and run the comparative homeostatic simulation:
 
 ```bash
-git clone https://github.com
+git clone https://github.com/sp19xx-tech/hive-cognitive-protocol.git
 cd hive-cognitive-protocol
 python -m core.simulation_demo
 ```
