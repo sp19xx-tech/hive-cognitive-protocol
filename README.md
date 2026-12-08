@@ -112,11 +112,11 @@ If you use this architecture, terminology, or reference implementation in your r
 
 ```bibtex
 @misc{pushkin_sm_2026_hive,
-  author       = {Pushkin\_SM},
+  author       = {Pushkin Sergei},
   title        = {The Hive Cognitive Protocol: Architectural Tensegrity for Polycentric Multi-Agent Systems (Whitepaper v1.3)},
   year         = {2026},
   publisher    = {Zenodo},
-  doi          = {10.5281/zenodo.19555683},
+  doi          = {10.5281/zenodo.24747407},
   url          = {https://doi.org}
 }
 ```
