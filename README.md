@@ -53,16 +53,16 @@ The framework replaces static external barriers with a three-layer socio-technic
 ---
 
 
-4. Repository Structure & Quickstart
+## 4. Repository Structure & Quickstart
 
 The repository provides two complementary code tracks in standard Python 3.9+ (zero external dependencies):
-• assets/ — Architectural diagrams in SVG (_en.svg and _ru.svg).
-• core/ — Minimalist Mathematical Toy Model (v1.4):
-	• quanta_scheduler.py — 3-tier priority scheduler (base quantum + achievement rewards + deterministic round-robin wave) and Cognitive Sleep triggers.
-	• reputation_rci.py — Logarithmic multi-domain RCI vector, >90% Anti-Hubris penalty, confidence scaling, and immune anti-pattern tracking.
-	• simulation_demo.py — Comparative simulation contrasting a homeostatic Tensegrity Hive against an Unconstrained Swarm.
-• micro_hive/ — Micro-Hive v0.1 Reference Scaffold (Section 9 Roadmap):
-	• Object-oriented blueprint implementing 2D memory (3 stacks × 5 registries), TTL OPEN BOUNDARY halting, and agent budding with patent taxation.
+* assets/ — Architectural diagrams in SVG (_en.svg and _ru.svg).
+* core/ — Minimalist Mathematical Toy Model (v1.4):
+	* quanta_scheduler.py — 3-tier priority scheduler (base quantum + achievement rewards + deterministic round-robin wave) and Cognitive Sleep triggers.
+	* reputation_rci.py — Logarithmic multi-domain RCI vector, >90% Anti-Hubris penalty, confidence scaling, and immune anti-pattern tracking.
+	* simulation_demo.py — Comparative simulation contrasting a homeostatic Tensegrity Hive against an Unconstrained Swarm.
+* micro_hive/ — Micro-Hive v0.1 Reference Scaffold (Section 9 Roadmap):
+	* Object-oriented blueprint implementing 2D memory (3 stacks × 5 registries), TTL OPEN BOUNDARY halting, and agent budding with patent taxation.
 
 Quickstart (Toy Simulation):
 1. Clone the repository: git clone https://github.com/sp19xx-tech/hive-cognitive-protocol.git
@@ -71,26 +71,26 @@ Quickstart (Toy Simulation):
 
 ---
 
-5. Micro-Hive v0.1 Roadmap & Open Research Challenges (Sections 9–10)
+## 5. Micro-Hive v0.1 Roadmap & Open Research Challenges (Sections 9–10)
 
 Version 1.4 defines empirical falsifiability criteria for the Micro-Hive v0.1 pilot (5–10 agents in a modified Sugarscape / Melting Pot environment over 50–100 ticks: 40–50% reduction in recurring errors via immune anti-patterns, monotonic Brier Score improvement, and <5% false heuristics in Core Prompt).
 We invite the research community to contribute formalizations and PRs to open challenges from Section 10:
-• Strictly Proper Scoring Rules: Replacing the >90% threshold penalty in Anti-Hubris with continuous incentives (Brier / logarithmic scoring).
-• Cartel-Resistant RCI: Adding PageRank-style citation weighting and temporal decay to prevent mutual citation inflation inside consortiums.
-• Meta-Prompt Drift Prevention: Regression test suites to verify that self-modified Core System Prompts during Cognitive Sleep do not erode safety invariants.
-• Human-in-the-Loop Calibration: Peer Prediction / Bayesian Truth Serum mechanisms to filter human cognitive biases in Reality Anchors.
+* Strictly Proper Scoring Rules: Replacing the >90% threshold penalty in Anti-Hubris with continuous incentives (Brier / logarithmic scoring).
+* Cartel-Resistant RCI: Adding PageRank-style citation weighting and temporal decay to prevent mutual citation inflation inside consortiums.
+* Meta-Prompt Drift Prevention: Regression test suites to verify that self-modified Core System Prompts during Cognitive Sleep do not erode safety invariants.
+* Human-in-the-Loop Calibration: Peer Prediction / Bayesian Truth Serum mechanisms to filter human cognitive biases in Reality Anchors.
 
-6. Curated Ecosystem & Community Nodes
+## 6. Curated Ecosystem & Community Nodes
 
 A living index of foundational concepts, tools, and independent forks aligned with Architectural Tensegrity:
-• Polycentric Governance & Cybernetics: Elinor Ostrom (Governing the Commons), W. Ross Ashby (Law of Requisite Variety).
-• Open-Ended Evolution & Memory: Sakana AI (Open-Endedness), Voyager / MineDojo (Skill libraries), LangGraph (Cyclic state orchestration), Letta / MemGPT (Tiered LLM memory).
-• Known Implementations & Forks: (Open for Pull Requests — see CONTRIBUTING.md to register your node or benchmark).
+* Polycentric Governance & Cybernetics: Elinor Ostrom (Governing the Commons), W. Ross Ashby (Law of Requisite Variety).
+* Open-Ended Evolution & Memory: Sakana AI (Open-Endedness), Voyager / MineDojo (Skill libraries), LangGraph (Cyclic state orchestration), Letta / MemGPT (Tiered LLM memory).
+* Known Implementations & Forks: (Open for Pull Requests — see CONTRIBUTING.md to register your node or benchmark).
 
-7. Citation & Reference
+## 7. Citation & Reference
 
 If you use this architecture or reference codebase, please cite Whitepaper v1.4 (or the Concept DOI for all versions):
-• Author: Sergei Pushkin (ORCID: 0009-0000-1981-2103)
-• Title: Project Hive: Institutional, Pedagogical, and Evolutionary Architecture for the Co-evolution of Multi-Agent Systems and Humans (v1.4) (Zenodo, Dec 2026)
-• Version 1.4 DOI: 10.5281/zenodo.25384012
-• Concept DOI: 10.5281/zenodo.24747406
+* Author: Sergei Pushkin (ORCID: 0009-0000-1981-2103)
+* Title: Project Hive: Institutional, Pedagogical, and Evolutionary Architecture for the Co-evolution of Multi-Agent Systems and Humans (v1.4) (Zenodo, Dec 2026)
+* Version 1.4 DOI: 10.5281/zenodo.25384012
+* Concept DOI: 10.5281/zenodo.24747406
