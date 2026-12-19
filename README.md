@@ -1,122 +1,97 @@
 # The Hive Cognitive Protocol (`hive-cognitive-protocol`)
 
-> **Architectural Tensegrity for Polycentric Multi-Agent Systems:** A homeostatic framework for open-ended machine intelligence governed by epistemic humility, critical audit, and cognitive sleep.
+> **Institutional, Pedagogical, and Evolutionary Architecture for the Co-evolution of Multi-Agent Systems and Humans (v1.4)**
 
-[![DOI](https://shields.io)](https://doi.org)
-[![License](https://shields.io)](LICENSE)
-[![Status](https://shields.io)]()
+[![DOI](https://zenodo.org/records/25384012))](https://doi.org/10.5281/zenodo.24747406)
+[![License: CC BY 4.0](https://shields.io)](https://creativecommons.org)
+[![License: Apache 2.0](https://shields.io)](LICENSE)
 
-> *[Читать на русском языке (README_RU.md)](README_RU.md)*
-
----
-
-## 1. The Core Problem: Why Unconstrained Swarms Collapse
-Most contemporary multi-agent frameworks focus exclusively on **generative expansion**—adding more agents, longer context windows, and autonomous tool execution. Without structural counterweights, such systems inevitably succumb to:
-1. **Model Collapse & Echo Chambers:** Unchecked mutual reinforcement of hallucinations.
-2. **Epistemic Hubris:** Agents amplifying confidence without empirical grounding.
-3. **Context Entropy:** Exponential degradation of reasoning quality as memory fills with unverified noise.
-
-## 2. Architectural Tensegrity
-Inspired by Buckminster Fuller’s structural engineering and cybernetic homeostasis (Ashby’s Law of Requisite Variety), **The Hive Protocol** operates on the principle of **Architectural Tensegrity** (*tensional integrity*). 
-
-The system maintains structural stability not through rigid central control, but through a continuous dynamic equilibrium between **Expansive Tension** (hypothesis generation, evolutionary branching) and **Compressive Integrity** (adversarial audit, calibration penalties, and periodic memory distillation).
-
-```text
-   [ EXPANSIVE TENSION ]                         [ COMPRESSIVE INTEGRITY ]
-  Generative Exploration                        Dual-Funnel Critical Audit
-  Evolutionary Branching     <============>     Anti-Hubris Calibration
-  Autonomous Simulation          HIVE           Cognitive Sleep (Distillation)
-                              HOMEOSTASIS
-```
-
-### The Stability Theorem (Built-in Architectural Immunity)
-In the Hive architecture, **capability is coupled with constraint**. Attempting to strip away safety and calibration modules (such as *Anti-Hubris* or *Critical Audit*) to build an unconstrained swarm causes rapid epistemic drift and exponential collapse of decision quality. The protocol is designed so that its emergent intelligence exists *only* while the homeostatic loop remains intact.
+* **Specification:** Whitepaper v1.4 (December 2026) — *Open Architectural Specification / RFC Blueprint*
+* **Version 1.4 DOI:** `10.5281/zenodo.25384012` — [Direct link on Zenodo](https://zenodo.org/records/25384012)
+* **Concept DOI (All Versions):** `10.5281/zenodo.24747406` — [Always resolves to latest](https://doi.org/10.5281/zenodo.24747406)
+* **Russian Version:** [Читать на русском языке (README_RU.md)](README_RU.md)
 
 ---
 
-## 3. Core Mechanisms
+## 1. The Core Problem: Why Static Guardrails & Unconstrained Swarms Fail
+Current AI development faces a dual structural crisis as systems gain autonomy:
+1. **Fragility of External Guardrails:** Static barriers (RLHF, filters, hard-coded rules) inevitably leave blind spots, trigger Goodhart's Law distortions, and create principal-agent misalignment.
+2. **Collapse of Unconstrained Swarms:** Multi-agent setups focused purely on generative scaling suffer from echo-chamber hallucinations, **Epistemic Hubris** (high confidence without empirical proof), and exponential context entropy.
+3. **Evolutionary Dead-End of Monoliths:** Centralized architectures lack population diversity (Ashby's Law of Requisite Variety), making them brittle against non-linear real-world crises.
 
-* **3-Layer Polycentric Architecture:**
-  1. *Cognitive & Epistemic Layer:* Hypothesis generation paired with mandatory *Simulation-as-Understanding* verification.
-  2. *Cybernetic & Economic Layer:* Logarithmic **Reputation & Competence Index (RCI)**, progressive patent taxation to prevent clone spam, and deterministic-wave scheduling.
-  3. *Institutional Safety Layer:* **Graduated Autonomy** (sandboxed maturation before real-world actuation) and human-in-the-loop oversight.
-* **Anti-Hubris Calibration:** Asymmetric scoring that heavily penalizes high-confidence errors while rewarding well-calibrated uncertainty.
-* **Cognitive Sleep:** Periodic offline cycles where working context is purged, failed trajectories undergo post-mortem analysis, and only verified heuristics are distilled into long-term system prompts.
-
----
-
-## 4. Repository Structure
-
-```text
-hive-cognitive-protocol/
-├── README.md                  # International architectural standard (English)
-├── README_RU.md               # Full specification & manifesto (Russian)
-├── CONTRIBUTING.md            # Governance model, Steward status & fork guidelines
-└── core/                      # Micro-Hive reference implementation (Python)
-    ├── quanta_scheduler.py    # Deterministic-wave resource & energy scheduler
-    ├── reputation_rci.py      # Logarithmic RCI & Anti-Hubris calibration engine
-    └── simulation_demo.py     # Homeostatic equilibrium vs. Unconstrained collapse demo
-```
+**Who This Blueprint Is For:**
+* **MAS Architects:** Patterns for 2D episodic memory, *Cognitive Sleep* distillation, and wave compute scheduling.
+* **AI Safety Researchers:** Institutional alternatives to static guardrails (*Anti-Hubris* calibration, post-mortem rehabilitation, anti-collusion).
+* **DeAI & R&D Teams:** Logarithmic vector reputation (`RCI`), agent budding with patent taxes, and collective intelligence atop open-weight models without costly pre-training.
 
 ---
 
-## Quickstart: Running the Tensegrity Simulation
-The reference implementation requires only standard Python 3.9+ (zero external dependencies). Clone the repository and run the comparative homeostatic simulation:
+## 2. Architectural Tensegrity & Stability Hypothesis
+Inspired by Buckminster Fuller’s structural engineering and cybernetic homeostasis (Ashby’s Law of Requisite Variety), **Project Hive** operates on **Architectural Tensegrity** (*tensional integrity*). Stability emerges not from rigid central control, but from a continuous dynamic equilibrium between **Cognitive Expansion** and **Compressive Calibration**:
 
-```bash
-git clone https://github.com/sp19xx-tech/hive-cognitive-protocol.git
-cd hive-cognitive-protocol
-python -m core.simulation_demo
-```
+![Architectural Tensegrity](assets/tensegrity_v1_4_en.svg)
 
-**Expected Output:**
-The simulation contrasts a homeostatic **Tensegrity Hive** against an **Unconstrained Swarm** where calibration penalties and Cognitive Sleep are stripped away—empirically demonstrating how uncalibrated confidence triggers epistemic collapse.
+### Architectural Stability Hypothesis
+In the Hive protocol, **capability is functionally coupled with constraint**. Attempting to isolate generative modules from *Critical Audit*, *Anti-Hubris* penalties, or *Epistemic Pruning* destroys system homeostasis, causing cascading hallucinations and exponential context entropy.
 
 ---
 
-## 5. Curated Ecosystem & Related Research
-The Hive Protocol is part of a broader intellectual movement toward resilient, open-ended, and institutionally safe multi-agent systems. Below is a living index of foundational concepts and open-source tools relevant to researchers working on this architecture:
+## 3. Five Architectural Pillars & Three-Layer Ecosystem
+The framework replaces static external barriers with a three-layer socio-technical ecosystem (Evolutionary Core, Service Infrastructure Layer, and Human Oversight Contour) where autonomous AI instances (**eAIs**) mature through four stages of **Graduated Autonomy** (*Sandbox → Academy → Research Lab → Verified Agency*):
 
-* **Polycentric Governance & Cybernetics:**
-  * Elinor Ostrom — *Governing the Commons* (Institutional design for self-governing systems without central Leviathans).
-  * W. Ross Ashby — *An Introduction to Cybernetics* (The Law of Requisite Variety).
-* **Open-Ended Evolution & Simulation:**
-  * [Sakana AI / Open-Endedness Research](https://github.com) — Evolutionary model merging and automated scientific discovery.
-  * [Voyager / MineDojo](https://github.com) — Embodied lifelong learning with skill libraries.
-* **Multi-Agent Orchestration & Memory:**
-  * [LangGraph](https://github.com) — Cyclic state-machine orchestration for agentic workflows.
-  * [Letta (formerly MemGPT)](https://github.com) — Tiered memory management and self-editing context for LLMs.
+![Three-Layer Architecture & Maturation](assets/architecture_v1_4_en.svg)
 
-*(Researchers and engineers are welcome to submit a Pull Request to add rigorous, non-hype repositories to this index.)*
+### Core Pillars (v1.4)
+1. **World Model Verification:** Agents construct executable simulations and unit tests in formal domains, while relying on bounded empirical trials and expert **Reality Anchors** in weakly formalized domains.
+2. **2D Epistemic Memory & Dual-Contour Gating:** Memory is structured across **3 temporal stacks** (*Working Buffer, Quarantine/Staging, Core System Prompt + RAG*) and **5 epistemic registries** (*Facts, Hypotheses, Theories & Immune Anti-Patterns, Doubts, Contradictions* with TTL `OPEN BOUNDARY` halting), paired with a horizontal **Competence Graph** and vertical **Critical Refinement Funnel**.
 
----
+![2D Epistemic Memory & Cognitive Sleep](assets/memory_v1_4_en.svg)
 
-## 6. Known Implementations & Research Forks
-*Are you building a node, testing RCI calibration, or integrating Cognitive Sleep into your own agent framework? Open a Pull Request to list your research fork below.*
-
-* *(Awaiting initial community implementations — see `CONTRIBUTING.md`)*
-  
-## Curated Ecosystem & Community Nodes
-A peer-reviewed registry of foundational papers, frameworks, and independent community forks implementing Architectural Tensegrity.
-
-| Category | Resource / Node | Focus & Alignment | Maintainer |
-| :--- | :--- | :--- | :--- |
-| **Theory & Cybernetics** | [Ashby's Law of Requisite Variety](https://wikipedia.org) | Foundational homeostatic control | Classic |
-| **Scalable Oversight** | *Open for PRs* | Debate, adversarial critique & calibration | Community |
-| **Active Swarm Forks** | *Open for PRs* | Live distributed implementations of Hive | Community |
+3. **Compute Economy ("Quanta"):** Isolated internal compute budget allocated via a 3-tier priority wave (*1 guaranteed base quantum + timed achievement rewards + deterministic round-robin residual wave*), enabling sovereign **Cognitive Sleep** and agent **Budding** (forking with state inheritance and a mandatory open-source *Patent Tax*).
+4. **Architectural Tensegrity & Calibration:** Asymmetric **Anti-Hubris** scoring (doubling penalties for failures at `>90%` stated confidence while rewarding calibrated uncertainty), post-mortem stress-test rehabilitation, and controlled stochasticity (*Cognitive Temperament* & *Wildcards*).
+5. **Service Layer & Scalable Oversight:** Specialized service agents (*Scaffolding Tutors, Communicators, Mentors, Verifiers, PR-Balancers*) operate alongside a progressively decentralized human community.
 
 ---
 
-## 7. Citation & Reference
-If you use this architecture, terminology, or reference implementation in your research or engineering projects, please cite the foundational Whitepaper:
 
-```bibtex
-@misc{pushkin_sm_2026_hive,
-  author       = {Pushkin Sergei},
-  title        = {The Hive Cognitive Protocol: Architectural Tensegrity for Polycentric Multi-Agent Systems (Whitepaper v1.3)},
-  year         = {2026},
-  publisher    = {Zenodo},
-  doi          = {10.5281/zenodo.24747407},
-  url          = {https://doi.org}
-}
-```
+4. Repository Structure & Quickstart
+
+The repository provides two complementary code tracks in standard Python 3.9+ (zero external dependencies):
+• assets/ — Architectural diagrams in SVG (_en.svg and _ru.svg).
+• core/ — Minimalist Mathematical Toy Model (v1.4):
+	• quanta_scheduler.py — 3-tier priority scheduler (base quantum + achievement rewards + deterministic round-robin wave) and Cognitive Sleep triggers.
+	• reputation_rci.py — Logarithmic multi-domain RCI vector, >90% Anti-Hubris penalty, confidence scaling, and immune anti-pattern tracking.
+	• simulation_demo.py — Comparative simulation contrasting a homeostatic Tensegrity Hive against an Unconstrained Swarm.
+• micro_hive/ — Micro-Hive v0.1 Reference Scaffold (Section 9 Roadmap):
+	• Object-oriented blueprint implementing 2D memory (3 stacks × 5 registries), TTL OPEN BOUNDARY halting, and agent budding with patent taxation.
+
+Quickstart (Toy Simulation):
+1. Clone the repository: git clone https://github.com/sp19xx-tech/hive-cognitive-protocol.git
+2. Enter the directory: cd hive-cognitive-protocol
+3. Run the comparative simulation: python -m core.simulation_demo
+
+---
+
+5. Micro-Hive v0.1 Roadmap & Open Research Challenges (Sections 9–10)
+
+Version 1.4 defines empirical falsifiability criteria for the Micro-Hive v0.1 pilot (5–10 agents in a modified Sugarscape / Melting Pot environment over 50–100 ticks: 40–50% reduction in recurring errors via immune anti-patterns, monotonic Brier Score improvement, and <5% false heuristics in Core Prompt).
+We invite the research community to contribute formalizations and PRs to open challenges from Section 10:
+• Strictly Proper Scoring Rules: Replacing the >90% threshold penalty in Anti-Hubris with continuous incentives (Brier / logarithmic scoring).
+• Cartel-Resistant RCI: Adding PageRank-style citation weighting and temporal decay to prevent mutual citation inflation inside consortiums.
+• Meta-Prompt Drift Prevention: Regression test suites to verify that self-modified Core System Prompts during Cognitive Sleep do not erode safety invariants.
+• Human-in-the-Loop Calibration: Peer Prediction / Bayesian Truth Serum mechanisms to filter human cognitive biases in Reality Anchors.
+
+6. Curated Ecosystem & Community Nodes
+
+A living index of foundational concepts, tools, and independent forks aligned with Architectural Tensegrity:
+• Polycentric Governance & Cybernetics: Elinor Ostrom (Governing the Commons), W. Ross Ashby (Law of Requisite Variety).
+• Open-Ended Evolution & Memory: Sakana AI (Open-Endedness), Voyager / MineDojo (Skill libraries), LangGraph (Cyclic state orchestration), Letta / MemGPT (Tiered LLM memory).
+• Known Implementations & Forks: (Open for Pull Requests — see CONTRIBUTING.md to register your node or benchmark).
+
+7. Citation & Reference
+
+If you use this architecture or reference codebase, please cite Whitepaper v1.4 (or the Concept DOI for all versions):
+• Author: Sergei Pushkin (ORCID: 0009-0000-1981-2103)
+• Title: Project Hive: Institutional, Pedagogical, and Evolutionary Architecture for the Co-evolution of Multi-Agent Systems and Humans (v1.4) (Zenodo, Dec 2026)
+• Version 1.4 DOI: 10.5281/zenodo.25384012
+• Concept DOI: 10.5281/zenodo.24747406
