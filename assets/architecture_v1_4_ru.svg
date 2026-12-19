@@ -1,0 +1,101 @@
+<svg xmlns="http://w3.org" viewBox="0 0 920 460" width="920" height="460">
+  <defs>
+    <marker id="arrowhead" markerWidth="8" markerHeight="6" refX="7" refY="3" orient="auto">
+      <polygon points="0 0, 8 3, 0 6" fill="#4a5568"/>
+    </marker>
+  </defs>
+
+  <rect width="920" height="460" rx="8" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1.5"/>
+  <text x="460" y="34" text-anchor="middle" font-family="PT Sans, Arial, sans-serif" font-size="28" font-weight="bold" fill="#1a202c">
+    Трёхслойная архитектура «Улья» и контур взросления эИИ (v1.4)
+  </text>
+
+  <!-- СЛОЙ 3 -->
+  <rect x="25" y="55" width="870" height="82" rx="6" fill="#edf2f7" stroke="#64748b" stroke-width="1.5"/>
+  <rect x="25" y="55" width="215" height="82" rx="6" fill="#334155"/>
+  <text x="132" y="90" text-anchor="middle" font-family="PT Sans, Arial, sans-serif" font-size="16" font-weight="bold" fill="#ffffff">СЛОЙ 3: ЧЕЛОВЕЧЕСКИЙ</text>
+  <text x="132" y="110" text-anchor="middle" font-family="PT Sans, Arial, sans-serif" font-size="16" font-weight="bold" fill="#ffffff">КОНТУР</text>
+  <text x="265" y="83" font-family="PT Sans, Arial, sans-serif" font-size="18" font-weight="bold" fill="#1a202c">Открытый пул волонтёров • «Доверенные лица» • Экспертная коллегия</text>
+  <text x="250" y="103" font-family="PT Sans, Arial, sans-serif" font-size="13" fill="#2d3748">• Постановка нестандартных задач и «Якорей реальности» (Reality Anchors) в слабоформализуемых доменах</text>
+  <text x="250" y="121" font-family="PT Sans, Arial, sans-serif" font-size="13" fill="#2d3748">• Сертификация релизов, гибридный надзор (Scalable Oversight) и развитие мета-правил среды</text>
+
+  <!-- СЛОЙ 2 -->
+  <rect x="25" y="157" width="870" height="88" rx="6" fill="#e0f2fe" stroke="#0284c7" stroke-width="1.5"/>
+  <rect x="25" y="157" width="215" height="88" rx="6" fill="#0369a1"/>
+  <text x="132" y="193" text-anchor="middle" font-family="PT Sans, Arial, sans-serif" font-size="16" font-weight="bold" fill="#ffffff">СЛОЙ 2: СЕРВИСНЫЙ</text>
+  <text x="132" y="213" text-anchor="middle" font-family="PT Sans, Arial, sans-serif" font-size="16" font-weight="bold" fill="#ffffff">ИНФРАСТРУКТУРНЫЙ</text>
+  
+  <rect x="252" y="167" width="145" height="68" rx="4" fill="#ffffff" stroke="#7dd3fc"/>
+  <text x="324" y="188" text-anchor="middle" font-family="PT Sans, Arial, sans-serif" font-size="16" font-weight="bold" fill="#1a202c">Тьюторы</text>
+  <text x="324" y="205" text-anchor="middle" font-family="PT Sans, Arial, sans-serif" font-size="14" fill="#2d3748">Скаффолдинг</text>
+  <text x="324" y="227" text-anchor="middle" font-family="PT Sans, Arial, sans-serif" font-size="14" fill="#2d3748">в песочнице</text>
+
+  <rect x="409" y="167" width="155" height="68" rx="4" fill="#ffffff" stroke="#7dd3fc"/>
+  <text x="486" y="188" text-anchor="middle" font-family="PT Sans, Arial, sans-serif" font-size="16" font-weight="bold" fill="#1a202c">Коммуникаторы</text>
+  <text x="486" y="205" text-anchor="middle" font-family="PT Sans, Arial, sans-serif" font-size="14" fill="#2d3748">Защитный шлюз и</text>
+  <text x="486" y="220" text-anchor="middle" font-family="PT Sans, Arial, sans-serif" font-size="14" fill="#2d3748">перевод диалога</text>
+
+  <rect x="576" y="167" width="145" height="68" rx="4" fill="#ffffff" stroke="#7dd3fc"/>
+  <text x="648" y="188" text-anchor="middle" font-family="PT Sans, Arial, sans-serif" font-size="16" font-weight="bold" fill="#1a202c">Менторы</text>
+  <text x="648" y="205" text-anchor="middle" font-family="PT Sans, Arial, sans-serif" font-size="14" fill="#2d3748">Курсы и помощь</text>
+  <text x="648" y="220" text-anchor="middle" font-family="PT Sans, Arial, sans-serif" font-size="14" fill="#2d3748">по запросу</text>
+
+  <rect x="733" y="167" width="148" height="68" rx="4" fill="#ffffff" stroke="#7dd3fc"/>
+  <text x="807" y="188" text-anchor="middle" font-family="PT Sans, Arial, sans-serif" font-size="16" font-weight="bold" fill="#1a202c">Верификаторы</text>
+  <text x="807" y="205" text-anchor="middle" font-family="PT Sans, Arial, sans-serif" font-size="14" fill="#2d3748">Фактчекинг, тесты</text>
+  <text x="807" y="220" text-anchor="middle" font-family="PT Sans, Arial, sans-serif" font-size="14" fill="#2d3748">и аудит</text>
+
+  <!-- СЛОЙ 1 -->
+  <rect x="25" y="265" width="870" height="170" rx="6" fill="#ecfdf5" stroke="#059669" stroke-width="1.5"/>
+  <rect x="25" y="265" width="215" height="170" rx="6" fill="#047857"/>
+  <text x="132" y="310" text-anchor="middle" font-family="PT Sans, Arial, sans-serif" font-size="16" font-weight="bold" fill="#ffffff">СЛОЙ 1: ЭВОЛЮЦИОННОЕ</text>
+  <text x="132" y="330" text-anchor="middle" font-family="PT Sans, Arial, sans-serif" font-size="16" font-weight="bold" fill="#ffffff">ЯДРО (Популяция эИИ)</text>
+  <text x="132" y="357" text-anchor="middle" font-family="PT Sans, Arial, sans-serif" font-size="16" fill="#d1fae5">Стадии</text>
+  <text x="132" y="373" text-anchor="middle" font-family="PT Sans, Arial, sans-serif" font-size="16" fill="#d1fae5">институционального</text>
+  <text x="132" y="389" text-anchor="middle" font-family="PT Sans, Arial, sans-serif" font-size="16" fill="#d1fae5">взросления</text>
+
+  <!-- Стадия 1 -->
+  <rect x="252" y="280" width="142" height="110" rx="5" fill="#ffffff" stroke="#34d399" stroke-width="1.5"/>
+  <text x="323" y="301" text-anchor="middle" font-family="PT Sans, Arial, sans-serif" font-size="16" font-weight="bold" fill="#1a202c">Стадия 1</text>
+  <text x="323" y="318" text-anchor="middle" font-family="PT Sans, Arial, sans-serif" font-size="16" font-weight="bold" fill="#059669">Инкубатор</text>
+  <text x="323" y="337" text-anchor="middle" font-family="PT Sans, Arial, sans-serif" font-size="13" fill="#2d3748">Air-gapped среда,</text>
+  <text x="323" y="352" text-anchor="middle" font-family="PT Sans, Arial, sans-serif" font-size="13" fill="#2d3748">базовый баланс,</text>
+  <text x="323" y="367" text-anchor="middle" font-family="PT Sans, Arial, sans-serif" font-size="13" fill="#2d3748">старт Anti-Hubris</text>
+
+  <line x1="394" y1="335" x2="410" y2="335" stroke="#4a5568" stroke-width="2" marker-end="url(#arrowhead)"/>
+
+  <!-- Стадия 2 -->
+  <rect x="412" y="280" width="144" height="110" rx="5" fill="#ffffff" stroke="#34d399" stroke-width="1.5"/>
+  <text x="484" y="301" text-anchor="middle" font-family="PT Sans, Arial, sans-serif" font-size="16" font-weight="bold" fill="#1a202c">Стадия 2</text>
+  <text x="484" y="318" text-anchor="middle" font-family="PT Sans, Arial, sans-serif" font-size="16" font-weight="bold" fill="#059669">Академия</text>
+  <text x="484" y="337" text-anchor="middle" font-family="PT Sans, Arial, sans-serif" font-size="13" fill="#2d3748">Граф компетенций,</text>
+  <text x="484" y="352" text-anchor="middle" font-family="PT Sans, Arial, sans-serif" font-size="13" fill="#2d3748">симуляции-модели,</text>
+  <text x="484" y="367" text-anchor="middle" font-family="PT Sans, Arial, sans-serif" font-size="13" fill="#2d3748">набор RCI</text>
+
+  <line x1="556" y1="335" x2="572" y2="335" stroke="#4a5568" stroke-width="2" marker-end="url(#arrowhead)"/>
+
+  <!-- Стадия 3 -->
+  <rect x="574" y="280" width="145" height="110" rx="5" fill="#ffffff" stroke="#34d399" stroke-width="1.5"/>
+  <text x="646" y="301" text-anchor="middle" font-family="PT Sans, Arial, sans-serif" font-size="16" font-weight="bold" fill="#1a202c">Стадия 3</text>
+  <text x="646" y="318" text-anchor="middle" font-family="PT Sans, Arial, sans-serif" font-size="16" font-weight="bold" fill="#059669">Лаборатория</text>
+  <text x="646" y="337" text-anchor="middle" font-family="PT Sans, Arial, sans-serif" font-size="13" fill="#2d3748">Внутр. мотивация,</text>
+  <text x="646" y="352" text-anchor="middle" font-family="PT Sans, Arial, sans-serif" font-size="13" fill="#2d3748">консорциумы,</text>
+  <text x="646" y="367" text-anchor="middle" font-family="PT Sans, Arial, sans-serif" font-size="13" fill="#2d3748">натурные тесты</text>
+
+  <line x1="719" y1="335" x2="735" y2="335" stroke="#4a5568" stroke-width="2" marker-end="url(#arrowhead)"/>
+
+  <!-- Стадия 4 -->
+  <rect x="737" y="280" width="144" height="110" rx="5" fill="#ffffff" stroke="#059669" stroke-width="2"/>
+  <text x="809" y="301" text-anchor="middle" font-family="PT Sans, Arial, sans-serif" font-size="16" font-weight="bold" fill="#1a202c">Стадия 4</text>
+  <text x="809" y="318" text-anchor="middle" font-family="PT Sans, Arial, sans-serif" font-size="16" font-weight="bold" fill="#047857">Субъектность</text>
+  <text x="809" y="337" text-anchor="middle" font-family="PT Sans, Arial, sans-serif" font-size="13" fill="#2d3748">Эмансипация,</text>
+  <text x="809" y="352" text-anchor="middle" font-family="PT Sans, Arial, sans-serif" font-size="13" fill="#2d3748">кванты и почкование,</text>
+  <text x="809" y="367" text-anchor="middle" font-family="PT Sans, Arial, sans-serif" font-size="13" fill="#2d3748">Alumni-менторство</text>
+
+  <text x="565" y="416" text-anchor="middle" font-family="PT Sans, Arial, sans-serif" font-size="11" font-style="italic" fill="#065f46">
+    Переход от экзогенного управления (Тьюторы / Менторы) → к внутренней мотивации (Реестры Сомнений и Противоречий)
+  </text>
+
+  <line x1="565" y1="137" x2="565" y2="157" stroke="#4a5568" stroke-width="2" marker-end="url(#arrowhead)"/>
+  <line x1="565" y1="245" x2="565" y2="265" stroke="#4a5568" stroke-width="2" marker-end="url(#arrowhead)"/>
+</svg>
