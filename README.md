@@ -2,7 +2,7 @@
 
 > **Institutional, Pedagogical, and Evolutionary Architecture for the Co-evolution of Multi-Agent Systems and Humans (v1.4)**
 
-[![DOI](https://zenodo.org/records/25384012))](https://doi.org/10.5281/zenodo.24747406)
+[![DOI](https://zenodo.org/records/25384012)](https://doi.org/10.5281/zenodo.24747406)
 [![License: CC BY 4.0](https://shields.io)](https://creativecommons.org)
 [![License: Apache 2.0](https://shields.io)](LICENSE)
 
