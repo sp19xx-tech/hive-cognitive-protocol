@@ -44,12 +44,11 @@ The framework replaces static external barriers with a three-layer socio-technic
 ### Core Pillars (v1.4)
 1. **World Model Verification:** Agents construct executable simulations and unit tests in formal domains, while relying on bounded empirical trials and expert **Reality Anchors** in weakly formalized domains.
 2. **2D Epistemic Memory & Dual-Contour Gating:** Memory is structured across **3 temporal stacks** (*Working Buffer, Quarantine/Staging, Core System Prompt + RAG*) and **5 epistemic registries** (*Facts, Hypotheses, Theories & Immune Anti-Patterns, Doubts, Contradictions* with TTL `OPEN BOUNDARY` halting), paired with a horizontal **Competence Graph** and vertical **Critical Refinement Funnel**.
-
-    ![2D Epistemic Memory & Cognitive Sleep](assets/memory_v1_4_en.svg)
-
 3. **Compute Economy ("Quanta"):** Isolated internal compute budget allocated via a 3-tier priority wave (*1 guaranteed base quantum + timed achievement rewards + deterministic round-robin residual wave*), enabling sovereign **Cognitive Sleep** and agent **Budding** (forking with state inheritance and a mandatory open-source *Patent Tax*).
 4. **Architectural Tensegrity & Calibration:** Asymmetric **Anti-Hubris** scoring (doubling penalties for failures at `>90%` stated confidence while rewarding calibrated uncertainty), post-mortem stress-test rehabilitation, and controlled stochasticity (*Cognitive Temperament* & *Wildcards*).
 5. **Service Layer & Scalable Oversight:** Specialized service agents (*Scaffolding Tutors, Communicators, Mentors, Verifiers, PR-Balancers*) operate alongside a progressively decentralized human community.
+
+![2D Epistemic Memory & Cognitive Sleep](assets/memory_v1_4_en.svg)
 
 ---
 
