@@ -39,7 +39,7 @@ In the Hive protocol, **capability is functionally coupled with constraint**. At
 ## 3. Five Architectural Pillars & Three-Layer Ecosystem
 The framework replaces static external barriers with a three-layer socio-technical ecosystem (Evolutionary Core, Service Infrastructure Layer, and Human Oversight Contour) where autonomous AI instances (**eAIs**) mature through four stages of **Graduated Autonomy** (*Sandbox → Academy → Research Lab → Verified Agency*):
 
-![Three-Layer Architecture & Maturation](assets/architecture_v1_4_en.svg)
+    ![Three-Layer Architecture & Maturation](assets/architecture_v1_4_en.svg)
 
 ### Core Pillars (v1.4)
 1. **World Model Verification:** Agents construct executable simulations and unit tests in formal domains, while relying on bounded empirical trials and expert **Reality Anchors** in weakly formalized domains.
